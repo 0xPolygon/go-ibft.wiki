@@ -1,5 +1,8 @@
 The architecture of `go-ibft` is lean, and doesn’t impose an implementation overhead on the side of packages using it.
 
+![State Machine diagram](https://user-images.githubusercontent.com/16712663/180475417-0c32bd6a-f4b7-4507-8ef3-33c4718f5947.png)
+
+
 ## Terminology
 
 `View` - view is considered to be a tuple (height, round number), for which consensus is being orchestrated
