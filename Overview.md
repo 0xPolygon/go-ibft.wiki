@@ -1,5 +1,3 @@
-# Overview
-
 `go-ibft` is a simple, straightforward, IBFT state machine implementation.
 
 It doesn't contain fancy synchronization logic, or any kind of transaction execution layer.
