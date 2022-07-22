@@ -1,5 +1,3 @@
-# Architecture
-
 The architecture of `go-ibft` is lean, and doesn’t impose an implementation overhead on the side of packages using it.
 
 ## Terminology
